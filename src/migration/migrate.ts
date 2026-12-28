@@ -1,5 +1,3 @@
-import { writeFileSync } from "node:fs";
-
 import type { NewConfig, OldConfig, OldPartialConfig } from "../config/config-objects";
 import { ERROR_LOG_FILE } from "../utilities/constants";
 import { fail } from "../utilities/fail";
@@ -34,6 +32,7 @@ import { updateVsCodeSettingsFormatOnSave } from "./actions/update-vscode-settin
 import { updateVsCodeSettingsFormatter } from "./actions/update-vscode-settings-formatter";
 import { MigrationContext, type MigrationContextOptions } from "./data/migration-context";
 import { applyFileSystemChanges } from "./executor/apply-file-system-changes";
+import { writeFileSync } from "node:fs";
 
 //----------------------------------------------------------------------------------------------------------------------
 // Data types

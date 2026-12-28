@@ -1,10 +1,9 @@
-import { mkdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
-
 import { LP_NEW_FILE_EXTENSION, LP_OLD_FILE_EXTENSION } from "../../utilities/constants";
 import { Path } from "../../utilities/path";
 import { Directory } from "../data/directory";
 import { File } from "../data/file";
 import { type FileOrDirectory } from "../data/file-or-directory-cache";
+import { mkdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 
 const EXECUTE_PERMISSION = 0o777;
 const READ_WRITE_PERMISSION = 0o666;

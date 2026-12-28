@@ -1,6 +1,5 @@
-import { execFileSync } from "node:child_process";
-
 import { Path } from "../../utilities/path";
+import { execFileSync } from "node:child_process";
 
 //----------------------------------------------------------------------------------------------------------------------
 // An externally run command

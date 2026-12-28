@@ -6,7 +6,6 @@
         "allowUmdGlobalAccess": false,
         "allowUnreachableCode": false,
         "allowUnusedLabels": false,
-        "alwaysStrict": true,
         "composite": false,
         "declaration": false,
         "declarationMap": false,
@@ -27,7 +26,7 @@
         "isolatedDeclarations": false,
         "isolatedModules": true,
         "lib": [
-            "es2022"
+            "es2025"
         ],
         "libReplacement": false,
         "module": "nodenext",
@@ -66,7 +65,7 @@
         "strictNullChecks": true,
         "strictPropertyInitialization": true,
         "stripInternal": true,
-        "target": "es2022",
+        "target": "es2025",
         "tsBuildInfoFile": "../build/.tsbuildinfo",
         "types": [
             "*"

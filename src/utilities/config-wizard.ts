@@ -1,6 +1,3 @@
-import { exit } from "node:process";
-import type { Choice } from "prompts";
-
 import { pinned, unpinned } from "../config/config-data-types";
 import type { ParsedConfig } from "../config/config-loader";
 import type { CommandLineConfig, NewConfig, OldPartialConfig } from "../config/config-objects";
@@ -42,6 +39,8 @@ import {
     toValidator,
     type ChoiceOptions,
 } from "./prompt";
+import { exit } from "node:process";
+import type { Choice } from "prompts";
 
 //----------------------------------------------------------------------------------------------------------------------
 // Data types
