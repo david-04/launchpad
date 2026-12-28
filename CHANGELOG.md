@@ -1,5 +1,9 @@
 # Change Log
 
+## [1.0.26](https://github.com/david-04/launchpad/releases/tag/v1.0.26) (2026-12-28)
+
+- Upgrade EcmaScript version to 2024 for web and 2025 for cli
+
 ## [1.0.25](https://github.com/david-04/launchpad/releases/tag/v1.0.25) (2026-05-30)
 
 - Modified oxfmt configuration to sort internal and external imports into a single group
