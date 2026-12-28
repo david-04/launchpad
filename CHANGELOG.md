@@ -1,8 +1,12 @@
 # Change Log
 
-## [1.0.26](https://github.com/david-04/launchpad/releases/tag/v1.0.26) (2026-12-28)
+## [1.0.27](https://github.com/david-04/launchpad/releases/tag/v1.0.27) (2026-12-28)
 
 - Upgrade EcmaScript version to 2024 for web and 2025 for cli
+
+## [1.0.26](https://github.com/david-04/launchpad/releases/tag/v1.0.26) (2026-12-28)
+
+- No changes (the build script failed to regenerate artifacts)
 
 ## [1.0.25](https://github.com/david-04/launchpad/releases/tag/v1.0.25) (2026-05-30)
 
