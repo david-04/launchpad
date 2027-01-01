@@ -2,11 +2,18 @@
     "compilerOptions": {
         //
         //--------------------------------------------------------------------------------------------------------------
+        // https://latentx-lab.github.io/ecma-compat-table/
+        // https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/with
+        // https://caniuse.com/
+        //--------------------------------------------------------------------------------------------------------------
+
+        "target": "es2024",
+        "lib": ["dom", "es2025", "es2026.collection", "es2026.iterator", "es2026.json", "es2026.typedarrays"],
+
+        //--------------------------------------------------------------------------------------------------------------
         // Language and environment
         //--------------------------------------------------------------------------------------------------------------
 
-        "target": "ES2024", //                              Set the JavaScript language version for emitted JavaScript and include compatible library declarations.
-        "lib": ["ES2024", "DOM"], //                        Specify a set of bundled library declaration files that describe the target runtime environment. - inherits from "target" and auto-includes DOM
         "jsx": "react-jsx", //                              Specify what JSX code is generated.
         // "jsxFactory": "React.createElement", //          only need to override when using preact | Specify the JSX factory function used when targeting React JSX emit, e.g. 'React.createElement' or 'h'.
         // "jsxFragmentFactory": "React.Fragment", //       same as jsxFactory | Specify the JSX Fragment reference used for fragments when targeting React JSX emit e.g. 'React.Fragment' or 'Fragment'.
