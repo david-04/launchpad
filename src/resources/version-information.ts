@@ -4,5 +4,5 @@ import { Version } from "../config/version-number";
 // Version information
 //----------------------------------------------------------------------------------------------------------------------
 
-export const VERSION_NUMBER = new Version(1, 0, 27); // NOSONAR
-export const COPYRIGHT_YEARS = "2023-2026";
+export const VERSION_NUMBER = new Version(1, 0, 28); // NOSONAR
+export const COPYRIGHT_YEARS = "2023-2027";

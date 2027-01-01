@@ -26,7 +26,13 @@
         "isolatedDeclarations": false,
         "isolatedModules": true,
         "lib": [
-            "es2025"
+            "es2025",
+            "es2026.array",
+            "es2026.collection",
+            "es2026.error",
+            "es2026.iterator",
+            "es2026.json",
+            "es2026.typedarrays"
         ],
         "libReplacement": false,
         "module": "nodenext",

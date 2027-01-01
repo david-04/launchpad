@@ -1,5 +1,9 @@
 # Change Log
 
+## [1.0.28](https://github.com/david-04/launchpad/releases/tag/v1.0.28) (2027-01-02)
+
+- Include more ES2025 + ES2026 library features in `tsconfig.json`
+
 ## [1.0.27](https://github.com/david-04/launchpad/releases/tag/v1.0.27) (2026-12-28)
 
 - Upgrade EcmaScript version to 2024 for web and 2025 for cli
